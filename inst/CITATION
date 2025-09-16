@@ -1,0 +1,11 @@
+citation(auto = meta)
+
+## preprint
+bibentry(bibtype = "Article",
+         title = "Variable information across SNPs in GWAS data can cause false rejections of colocalisation which can be resolved by proportional colocalisation tests",
+         author = c(person(c("Chris"), "Wallace"),
+                    person(c("Chloe"), "Robins"),
+                    person(c("Toby"), "Johnson")),
+         journal = "bioRxiv",
+         year = "2025", 
+         doi = "10.1101/2025.09.08.674910")

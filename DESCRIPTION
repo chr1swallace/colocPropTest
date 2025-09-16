@@ -1,6 +1,6 @@
 Package: colocPropTest
 Title: Proportional Testing for Colocalisation Analysis
-Version: 0.9.2
+Version: 0.9.3
 Authors@R: 
     person("Chris", "Wallace", email="cew54@cam.ac.uk", role = c("aut", "cre"),
            comment = c(ORCID = "0000-0001-9755-1703"))
@@ -13,7 +13,7 @@ Description: Colocalisation analysis tests whether two traits share a causal
   particular to identify false "H3" conclusions in 'coloc'.
 License: GPL (>= 3)
 Encoding: UTF-8
-RoxygenNote: 7.2.3
+RoxygenNote: 7.3.2
 VignetteBuilder: knitr
 Depends: magrittr, data.table
 Imports: car, coloc, graphics, stats, utils

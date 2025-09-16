@@ -14,6 +14,7 @@ run_proptests(
   r2.thr = 0.95,
   maxtests = 10000,
   nauto = 200,
+  nsnps = NULL,
   adjust_n = FALSE
 )
 }
@@ -22,26 +23,34 @@ run_proptests(
 
 \item{S2}{coloc dataset 2}
 
-\item{LD}{LD matrix - rownames, colnames capture the snps and S1$snp[j] must
-be represented}
+\item{LD}{LD matrix - rownames, colnames capture the snps and
+S1$snp[j] must be represented}
 
-\item{topsnps}{list of topsnps to be considered for testing or, if "auto",
-will be automatically selected}
+\item{topsnps}{list of topsnps to be considered for testing or, if
+"auto", will be automatically selected}
 
-\item{r2.thr}{r2 threshold for initial tagging step - includes only one of
-any set of snps in mutually high LD with r2 > r2.thr}
+\item{r2.thr}{r2 threshold for initial tagging step - includes
+only one of any set of snps in mutually high LD with r2 >
+r2.thr}
 
-\item{maxtests}{maximum number of test pairs to consider. if more than
-maxtests pairs available, will select a random sample.}
+\item{maxtests}{maximum number of test pairs to consider. if more
+than maxtests pairs available, will select a random sample.}
 
-\item{nauto}{number of snps to use when automatically defining topsnps. only
-has an effect if topsnps=="auto"}
+\item{nauto}{number of snps to use when automatically defining
+topsnps. only has an effect if topsnps=="auto"}
 
-\item{adjust_n}{TRUE if you want to adjust for variable sample size between
-snps. This is only set up for case control data at the moment (ask if you
-need quantitative) and requires that you supply separately the number of
-cases and controls at each snp in each dataset, as vector elements of the lists
-called n1 (cases) and n0 (controls)}
+\item{nsnps}{if you are supplying data for only a subset of the
+snps in a region, then use nsnps to supply the total number of
+snps in the region. This is used to define the FDR
+correction. If NULL (default), will use the number of snps in
+common between S1 and S2.}
+
+\item{adjust_n}{TRUE if you want to adjust for variable sample
+size between snps. This is only set up for case control data
+at the moment (ask if you need quantitative) and requires that
+you supply separately the number of cases and controls at each
+snp in each dataset, as vector elements of the lists S1 and
+S2, called n1 (cases) and n0 (controls)}
 }
 \value{
 data.table containing the tests run
