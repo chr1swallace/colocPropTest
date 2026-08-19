@@ -12,5 +12,10 @@ run_proptests().
 \author{
 \strong{Maintainer}: Chris Wallace \email{cew54@cam.ac.uk} (\href{https://orcid.org/0000-0001-9755-1703}{ORCID})
 
+Authors:
+\itemize{
+  \item Chris Wallace \email{cew54@cam.ac.uk} (\href{https://orcid.org/0000-0001-9755-1703}{ORCID})
+}
+
 }
 \keyword{internal}

@@ -1,4 +1,4 @@
-#'@import data.table
+#'@importFrom data.table := as.data.table
 #'@importFrom car ellipse
 #'@importFrom graphics mtext plot
 #'@importFrom stats filter optimize p.adjust pchisq pnorm as.dist cutree hclust

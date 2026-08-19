@@ -13,10 +13,9 @@ Description: Colocalisation analysis tests whether two traits share a causal
   particular to identify false "H3" conclusions in 'coloc'.
 License: GPL (>= 3)
 Encoding: UTF-8
-RoxygenNote: 7.3.2
 VignetteBuilder: knitr
-Depends: magrittr, data.table
-Imports: car, coloc, graphics, stats, utils
+Depends: magrittr
+Imports: car, coloc, graphics, stats, utils, data.table
 Suggests: knitr, plotrix, testthat (>= 3.0.0)
 Config/testthat/edition: 3
 NeedsCompilation: no
@@ -26,3 +25,4 @@ Author: Chris Wallace [aut, cre] (ORCID:
 Maintainer: Chris Wallace <cew54@cam.ac.uk>
 Repository: CRAN
 Date/Publication: 2025-09-08 21:20:12 UTC
+Config/roxygen2/version: 8.0.0
